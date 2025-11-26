@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Autora de la página -->
+    <meta name="author" content="moirandrea.m@gmail.com">
+    <!-- Titulo de la página -->
+    <title>Pagina de Perfil</title>
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+    <!-- Link Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <h1 class="nav-title">Perfil</h1>
+        <div class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Mi Perfil</a></li>
+                <li> <a href="#">Encontrar Conexiones</a></li>
+            </ul>
+            <button type="button" class="btn-sesion">Cerrar Sesión</button>
+        </div>
+    </nav>
+    <div class="main-content">
+        <div class="columna-izq">
+            <!-- Bloque Perfil  -->
+            <div class="tarjeta">
+                <div class="parte-superior"></div>
+                <!-- Imagen  -->
+                <div>
+                    <img class="pascual" src="static/images/foto-perfil-pascu.jpeg" alt="Gato Pascual">
+                </div>
+                <h1 class="informacion">Pascual</h1>
+                <p class="informacion"> Santiago, Chile.</p>
+                <p class="informacion"> Gatito Regalón | Adicto al Churu y a los cariños.</p>
+                <div class="info">
+                    <p> Pascual es un gatito regalón que disfruta los mimos, le gusta mucho tomar agua, mirar por la
+                        ventana y
+                        tomar
+                        el sol. Un compañero dulce, suave, gordito y lleno de ternura. Fue adoptado en Navidad.
+                    </p>
+                </div>
+                <!-- Boton Editar Perfil  -->
+                <div>
+                    <button class="edit-profile"><i class="bi bi-gear-fill"> </i>edit profile</butto>
+                </div>
+            </div>
+
+            <!-- Bloque información Educación -->
+            <div class="tarjeta-educacion">
+                <h1 class="educacion">Educación</h1>
+                <p class="educacion">Skillnest - Bootcamp de Desarrollo Front end.</p>
+                <p class="educacion">Nov 2025 - Dic 2025</p>
+                <p class="educacion">Triple cinturón negro en Python, MERN y C#.</p>
+            </div>
+        </div>
+        <div class="columna-der">
+            <!-- Bloque solicitudes de amistad -->
+            <div class="solicitudes">
+                <h2>Solicitudes de Conexión (2)</h2>
+                <div>
+                    <img class="img-soli" src="static/images/moira.jpeg" alt="Moira">
+                    <span>Moira Maldonado</span>
+                    <button class="acep"> <i class="bi bi-check-circle"> </i><i class="bi bi-x-circle"> </i> </button>
+                </div>
+                <div>
+                    <img class="img-soli" src="static/images/gato-con-botas.jpg" alt="Gato con botas">
+                    <span>Gato con Botas</span>
+                    <button class="acep"> <i class="bi bi-check-circle"> </i><i class="bi bi-x-circle"> </i> </button>
+                </div>
+            </div>
+
+            <!-- Bloque amistades -->
+            <div class="amistades">
+                <h2>Tus Conexiones (+500)</h2>
+                <div>
+                    <img class="imagenes" src="static/images/garfield.png" alt="garfield">
+                    <span>Garfield</span>
+                </div>
+                <div>
+                    <img class="imagenes" src="static/images/marie.png" alt="marie">
+                    <span>Marie</span>
+                </div>
+                <div>
+                    <img class="imagenes" src="static/images/tom.png" alt="tom">
+                    <span>Tom</span>
+                </div>
+                <div>
+                    <img class="imagenes" src="static/images/doraemon.png" alt="doraemon">
+                    <span>Doraemon</span>
+                </div>
+                <div>
+                    <img class="imagenes" src="static/images/silvestre.png" alt="silvestre">
+                    <span>Silvestre</span>
+                </div>
+                <div>
+                    <img class="imagenes" src="static/images/hellokitty.png" alt="hello-kitty">
+                    <span>Hello Kitty</span>
+                </div>
+                <div>
+                    <img class="imagenes" src="static/images/felix.png" alt="felix">
+                    <span>Felix</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script JS -->
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
